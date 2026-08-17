@@ -1,0 +1,22 @@
+{
+  "name": "uptimex",
+  "version": "1.0.0",
+  "description": "Production-oriented website monitoring platform",
+  "private": true,
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "test:health": "powershell -Command \"Invoke-RestMethod -Uri http://localhost:5000/api/health\""
+  },
+  "keywords": [
+    "uptime",
+    "monitoring",
+    "observability",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC"
+}
